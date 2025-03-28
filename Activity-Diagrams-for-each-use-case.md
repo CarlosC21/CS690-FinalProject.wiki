@@ -1,7 +1,7 @@
 **Diagrams:**
 1. UC1: Create Travel Itinerary
 
-![image](https://github.com/user-attachments/assets/541d4a67-c617-496f-8a17-5c7e133107d2)
+![image](https://github.com/user-attachments/assets/47dfc029-21da-4e6d-a4dd-c6cd120485bf)
 
 2. UC2: Travel Budget 
 
