@@ -17,7 +17,8 @@
 
 5. Tracking Flights and Hotels
 
-![image](https://github.com/user-attachments/assets/0a13209e-6266-465f-b752-91fb99c89340)
+![image](https://github.com/user-attachments/assets/fc89976a-c125-4fe8-8280-b69cd7f3015a)
+
 
 6. Data Syncing
 
