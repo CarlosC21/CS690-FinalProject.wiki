@@ -9,7 +9,7 @@
 
 3. Organizing Destinations
 
-![image](https://github.com/user-attachments/assets/af8f6b29-23d9-415f-b14f-159e0281cf5d)
+![image](https://github.com/user-attachments/assets/f9bdab88-db95-4ade-9a0e-8acc0b0862d3)
 
 4. Adding Activities
 
