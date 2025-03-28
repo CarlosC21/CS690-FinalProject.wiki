@@ -7,10 +7,10 @@
 * Handles client requests and integrates business logic
 
 3. Data Base - SQL Server 
-For data storage (itineraries, expenses, and users)
+* For data storage (itineraries, expenses, and users)
 
 4. Authentical - Identity Server
-For secure user management 
+* For secure user management 
 
 5. Deployment - Azure App Service
-With CI/CD using Github Actions
+* With CI/CD using Github Actions
