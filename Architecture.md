@@ -14,3 +14,7 @@
 
 5. Deployment - Azure App Service
 * With CI/CD using Github Actions
+
+**Diagram**
+
+![image](https://github.com/user-attachments/assets/a20de847-031b-4c4c-ad4c-2b42a64b35de)
