@@ -22,7 +22,7 @@
 
 6. Data Syncing
 
-![image](https://github.com/user-attachments/assets/51471872-df4a-4e7a-9c4a-12428006245a)
+![image](https://github.com/user-attachments/assets/e862a537-e5df-4993-8971-d39c4fce73bc)
 
 7. UI Navigation 
 
