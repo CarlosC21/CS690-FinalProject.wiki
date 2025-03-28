@@ -5,7 +5,7 @@
 
 2. UC2: Travel Budget 
 
-![image](https://github.com/user-attachments/assets/6cf116a0-51a0-4abe-84fd-a6b1d0ec51a3)
+![image](https://github.com/user-attachments/assets/42a9c536-9009-4f3d-a68b-4908a4747aa2)
 
 3. Organizing Destinations
 
