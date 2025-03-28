@@ -26,5 +26,4 @@
 
 7. UI Navigation 
 
-![image](https://github.com/user-attachments/assets/ea541405-bc1c-4712-93c3-1754edb95056)
-      
+![image](https://github.com/user-attachments/assets/32e9278f-6332-4d0b-8296-f27733a04ef0)
