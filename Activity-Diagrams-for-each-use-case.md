@@ -13,7 +13,7 @@
 
 4. Adding Activities
 
-![image](https://github.com/user-attachments/assets/6381b9ee-2fc0-4091-831c-3a21d09b093b)
+![image](https://github.com/user-attachments/assets/474143c0-791d-488b-b55b-4f3269df676c)
 
 5. Tracking Flights and Hotels
 
