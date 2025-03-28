@@ -20,3 +20,7 @@
 **UI Components**
 * Clean Layout
 * Minimal Clicks
+
+**Diagram**
+
+![image](https://github.com/user-attachments/assets/0eacfa8e-c5cd-44f6-831a-757fd0310a7d)
