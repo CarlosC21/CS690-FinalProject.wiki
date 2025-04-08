@@ -2,7 +2,7 @@
 
 Once steps in Deployment Documentation done, application will look as follows: 
 
-# 1. First prompted to `Enter Starting Budget`
+# 1. First prompted to Enter Starting Budget
 
 ![image](https://github.com/user-attachments/assets/5c4f0163-74f8-4e64-866d-5e83fd1dfdfa)
 
