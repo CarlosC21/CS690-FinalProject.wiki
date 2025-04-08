@@ -1,6 +1,6 @@
 # Run Application
 
-Once steps in Deployment Documentation done, application will look as follows: 
+Once steps in Deployment Documentation done, application will run as follows: 
 
 # 1. First prompted to Enter Starting Budget
 
