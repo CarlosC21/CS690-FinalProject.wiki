@@ -1,16 +1,20 @@
 # Download Project
 
-To run project locally, download the latest release from the following link:
+To run project locally, you need .NET Runtime 8.0.
+
+Download the latest release from the following link. Go to the `.zip`:
 
 [Download Project](https://github.com/CarlosC21/CS690-FinalProject/releases/tag/v1.0.0)
 
 # Extract the Program 
 
-Once extracted, navigate to `AvaItineraryPlanner.dll` file.
+Extract all and choose folder for contents.
 
 # Running Project 
 
-With .NET installed, launch application using: 
-`dotnet /full/path/to/AvaItineraryPlanner.dll`
+Open Command Prompt or Powershell
+Navigate to folder where files were extracted.
+Run application:
+`AvaItineraryPlanner.dll`
 
 **Use path on your machine to run AvaItineraryPlanner.dll**
