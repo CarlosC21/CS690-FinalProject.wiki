@@ -1,4 +1,6 @@
-# To run project locally, download the latest release from the following link:
+# Download Project
+
+To run project locally, download the latest release from the following link:
 
 [Download Project](https://github.com/CarlosC21/CS690-FinalProject/releases/tag/v1.0.0)
 
