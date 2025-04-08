@@ -12,9 +12,9 @@ Extract all and choose folder for contents.
 
 # Running Project 
 
-Open Command Prompt or Powershell
-Navigate to folder where files were extracted.
-Run application:
+* Open Command Prompt or Powershell
+* Navigate to folder where files were extracted.
+* Run application:
 `dotnet AvaItineraryPlanner.dll`
 
 **Use path on your machine to run AvaItineraryPlanner.dll**
