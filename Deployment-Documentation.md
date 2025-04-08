@@ -15,6 +15,6 @@ Extract all and choose folder for contents.
 Open Command Prompt or Powershell
 Navigate to folder where files were extracted.
 Run application:
-`AvaItineraryPlanner.dll`
+`dotnet AvaItineraryPlanner.dll`
 
 **Use path on your machine to run AvaItineraryPlanner.dll**
