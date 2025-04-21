@@ -1,7 +1,7 @@
 # Introduction
 
 Please  check Home Page for Project description. 
-[Home Page](https://github.com/CarlosC21/CS690-FinalProject/wiki)
+* [Home Page](https://github.com/CarlosC21/CS690-FinalProject/wiki)
 
 Users: 
 Application assists as a tool to create Itinerary for traveling.
