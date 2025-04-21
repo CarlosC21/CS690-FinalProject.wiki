@@ -2,32 +2,36 @@
 
 Once steps in Deployment Documentation done, application will run as follows: 
 
-# 1. First prompted to Enter Starting Budget
+# 1. First prompted to Enter name of Trip
 
-![image](https://github.com/user-attachments/assets/5c4f0163-74f8-4e64-866d-5e83fd1dfdfa)
+![image](https://github.com/user-attachments/assets/90169f7a-b268-468a-810f-0da269dd4db0)
 
+# 2. Enter Starting Budget
 
-# 2. Enter the Trip Name
+![image](https://github.com/user-attachments/assets/4563cbbb-c4c5-4396-802c-c1ffb1971f8f)
 
-![image](https://github.com/user-attachments/assets/2370202e-81b1-43b9-a38c-7860caaa2a6b)
+# 3. Enter Start Date
 
-# 3. Enter Start and End date
+![image](https://github.com/user-attachments/assets/49011074-f4c6-4151-bf26-8e3dfd7b1c9d)
 
-![image](https://github.com/user-attachments/assets/c05c4b71-0dbb-4324-a1e9-3eea92235c1f)
+# 4. Enter Country
 
-# 4. Enter City Name
+![image](https://github.com/user-attachments/assets/e101ceeb-3288-475d-a0ef-119007004f9f)
 
-![image](https://github.com/user-attachments/assets/11004b64-3a91-4fb3-9020-abb473ba63cd)
+# 5. Enter number of cities in Country
 
+![image](https://github.com/user-attachments/assets/82093c6b-e9ea-4624-b15a-662467300711)
 
-# 5. Enter Activity Name with cost
+# 6. Enter details for City - Name, Days, Accommodation, Flight Cost, Activity Details
 
-![image](https://github.com/user-attachments/assets/bbb84f1c-1d27-4218-bbe6-50a554f8d47f)
+![image](https://github.com/user-attachments/assets/9ffd01eb-5bbc-4148-8fe3-b3b1fd08be9f)
 
+# 7. User is able to add more Countries
 
+![image](https://github.com/user-attachments/assets/a5b1e3c0-433e-45da-a55c-5dea5b7521c8)
 
-# 6. Option to add another activity y/n. If yes, user can continue. If no, program will will end.
+# 8. Once done, Trip Summary is given
 
-![image](https://github.com/user-attachments/assets/d9989b91-2fd1-47b8-91d3-ee6e6f5a2662)
+![image](https://github.com/user-attachments/assets/05066826-a2cf-45a2-9072-a4f8f4583caa)
 
 
