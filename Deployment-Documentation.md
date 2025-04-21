@@ -4,7 +4,7 @@ To run project locally, you need .NET Runtime 8.0.
 
 Download the latest release from the following link. Go to the `.zip`:
 
-[Find Zip Here](https://github.com/CarlosC21/CS690-FinalProject/releases/tag/v2.0.0)
+[Find Zip Here (V2 as changes were not made)](https://github.com/CarlosC21/CS690-FinalProject/releases/tag/v2.0.0)
 
 # Extract the Program 
 
