@@ -6,21 +6,14 @@ Please  check Home Page for Project description.
 Users: 
 Application assists as a tool to create Itinerary for traveling.
 
-# File and Folder Descriptions 
-<html>
-<body>
-<!--StartFragment-->
-File/Folder | Description
--- | --
-Program.cs | CLI entry point for the application
-User.cs | Handles user creation, login, and authentication
-ExpenseRecord.cs | Manages creation of expense records and related debt entries
-Debt.cs | Manages outstanding debts and their payment status
-Logins.txt | Stores registered usernames and passwords
-ExpenseRecords.txt | Stores all user-entered expense records
-Debts.txt | Stores information about all active and paid debts
-ProjectIOU.Tests/ | Contains xUnit test files for validating functionality
+# File Descriptions
+![image](https://github.com/user-attachments/assets/54cc5cd1-9c4a-46f9-835d-86c73caba9e3)
 
-<!--EndFragment-->
-</body>
-</html>
+# Version History
+![image](https://github.com/user-attachments/assets/ddfb1b20-af6d-4413-a97e-eb65e2a5a92b)
+
+# Adding Features
+* Prerequisites:
+* * Review Documentation
+* * Make sure system meets environment needs
+* Contact **Owner** for access, technical assistance or questions!
